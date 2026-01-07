@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Nunito", Arial, sans-serif;
+  background: #faf9f6;
+  color: #2e2e2e;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: white;
+}
+
+.header nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #2e2e2e;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 40px;
+  background: linear-gradient(135deg, #8ec5fc, #cdb4db);
+  color: white;
+}
+
+.hero h1 {
+  font-size: 46px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 35px;
+}
+
+.btn {
+  background: #b8e0d2;
+  padding: 15px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  color: #2e2e2e;
+  font-weight: bold;
+}
+
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px;
+  background: white;
+}
+
+.feature {
+  font-weight: bold;
+}
+
+.collections {
+  padding: 80px 50px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.card {
+  background: white;
+  padding: 35px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.story {
+  padding: 80px 50px;
+  background: #b8e0d2;
+  text-align: center;
+}
+
+.wholesale {
+  padding: 80px 50px;
+  text-align: center;
+}
+
+.secondary {
+  background: #8ec5fc;
+  color: white;
+}
+
+.footer {
+  background: #2e2e2e;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Algeria Kids Toys — Homepage Designs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700&family=Cairo:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #0b1b1e;
+        --card: #101f23;
+        --text: #eaf2f3;
+        --muted: #9fb1b7;
+        --accent: #ffcc00;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: "Baloo 2", system-ui, -apple-system, Segoe UI, Roboto,
+          "Cairo", sans-serif;
+        background: radial-gradient(
+          1200px 600px at 20% 10%,
+          #152b31 0%,
+          #091417 60%,
+          #061013 100%
+        );
+        color: var(--text);
+      }
+      header {
+        padding: 32px 24px;
+        text-align: center;
+      }
+      h1 {
+        font-size: 2rem;
+        margin: 0 0 8px;
+        letter-spacing: 0.5px;
+      }
+      p.tagline {
+        margin: 0 auto;
+        max-width: 900px;
+        color: var(--muted);
+      }
+      .grid {
+        display: grid;
+        gap: 20px;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        padding: 24px;
+        max-width: 1100px;
+        margin: 0 auto;
+      }
+      .card {
+        background: linear-gradient(180deg, #0e1f23 0%, #0a181b 100%);
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+        display: flex;
+        flex-direction: column;
+      }
+      .card header {
+        padding: 20px;
+        text-align: left;
+      }
+      .card h2 {
+        margin: 0;
+        font-size: 1.25rem;
+      }
+      .swatches {
+        display: flex;
+        gap: 8px;
+        padding: 0 20px 20px;
+        flex-wrap: wrap;
+      }
+      .swatch {
+        width: 28px;
+        height: 28px;
+        border-radius: 6px;
+        border: 1px solid rgba(255, 255, 255, 0.25);
+      }
+      .content {
+        padding: 0 20px 20px;
+        color: var(--muted);
+        flex: 1;
+      }
+      .actions {
+        padding: 20px;
+        display: flex;
+        gap: 12px;
+        border-top: 1px solid rgba(255, 255, 255, 0.06);
+      }
+      .btn {
+        appearance: none;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        color: var(--text);
+        background: transparent;
+        padding: 10px 14px;
+        border-radius: 10px;
+        text-decoration: none;
+        transition: 0.2s ease;
+        font-weight: 700;
+      }
+      .btn:hover {
+        border-color: var(--accent);
+        color: var(--accent);
+        transform: translateY(-1px);
+      }
+      footer {
+        text-align: center;
+        padding: 24px;
+        color: var(--muted);
+      }
+      .locale {
+        font-family: "Cairo", sans-serif;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Algeria Kids Toys — Homepage Concepts</h1>
+      <p class="tagline">
+        Three client-ready homepage designs for an Algerian kids toy factory
+        blending local clothing styles with imported toys from China. Each
+        design uses a distinct palette grounded in color psychology research and
+        Algerian cultural references for playful, trustworthy shopping
+        experiences.
+      </p>
+      <p class="tagline locale" dir="rtl">
+        ثلاث تصاميم جاهزة لصفحة رئيسية لمصنع لعب أطفال جزائري، بمزيج من الطابع
+        المحلي والمنتجات المستوردة. كل تصميم بألوان مدروسة لخبرة تسوق مرحة
+        وآمنة.
+      </p>
+    </header>
+
+    <main class="grid">
+      <article class="card" aria-labelledby="title-sahara">
+        <header>
+          <h2 id="title-sahara">Sahara Flag — Playful Trust</h2>
+        </header>
+        <div class="swatches" aria-label="Color swatches">
+          <div
+            class="swatch"
+            style="background: #007a33"
+            title="#007A33 Algeria Green"
+          ></div>
+          <div
+            class="swatch"
+            style="background: #c8102e"
+            title="#C8102E Algeria Red"
+          ></div>
+          <div
+            class="swatch"
+            style="background: #ffffff"
+            title="#FFFFFF White"
+          ></div>
+          <div
+            class="swatch"
+            style="background: #f4e1c1"
+            title="#F4E1C1 Sahara Sand"
+          ></div>
+          <div
+            class="swatch"
+            style="background: #0b2a42"
+            title="#0B2A42 Deep Navy"
+          ></div>
+        </div>
+        <div class="content">
+          Grounded in Algeria’s flag colors (#007A33 green, #C8102E red, white),
+          softened with Sahara sand and deep navy for contrast. Balances
+          national pride with friendly, kid-safe vibes.
+        </div>
+        <div class="actions">
+          <a class="btn" href="sahara-flag-home.html">Open Homepage</a>
+        </div>
+      </article>
+
+      <article class="card" aria-labelledby="title-kabyle">
+        <header>
+          <h2 id="title-kabyle">Kabyle Sunshine — Crafted Joy</h2>
+        </header>
+        <div class="swatches" aria-label="Color swatches">
+          <div
+            class="swatch"
+            style="background: #ffc107"
+            title="#FFC107 Amber"
+          ></div>
+          <div
+            class="swatch"
+            style="background: #1e56a0"
+            title="#1E56A0 Royal Blue"
+          ></div>
+          <div
+            class="swatch"
+            style="background: #1aae9f"
+            title="#1AAE9F Teal"
+          ></div>
+          <div
+            class="swatch"
+            style="background: #d96c3d"
+            title="#D96C3D Terracotta"
+          ></div>
+          <div
+            class="swatch"
+            style="background: #fff8e7"
+            title="#FFF8E7 Cream"
+          ></div>
+        </div>
+        <div class="content">
+          Inspired by Amazigh/Kabyle craft tones—sunlit ambers, royal blues, and
+          terracotta accents—celebrating handmade Algerian clothing styles for
+          toys.
+        </div>
+        <div class="actions">
+          <a class="btn" href="kabyle-sun-home.html">Open Homepage</a>
+        </div>
+      </article>
+
+      <article class="card" aria-labelledby="title-casbah">
+        <header>
+          <h2 id="title-casbah">Casbah Play — Modern Pop</h2>
+        </header>
+        <div class="swatches" aria-label="Color swatches">
+          <div
+            class="swatch"
+            style="background: #32d2a4"
+            title="#32D2A4 Mint"
+          ></div>
+          <div
+            class="swatch"
+            style="background: #ff6f61"
+            title="#FF6F61 Coral"
+          ></div>
+          <div
+            class="swatch"
+            style="background: #5ec2f3"
+            title="#5EC2F3 Sky Blue"
+          ></div>
+          <div
+            class="swatch"
+            style="background: #f5a623"
+            title="#F5A623 Saffron"
+          ></div>
+          <div
+            class="swatch"
+            style="background: #2e2e2e"
+            title="#2E2E2E Charcoal"
+          ></div>
+        </div>
+        <div class="content">
+          Trendy ecommerce palette with friendly high-contrast pops—ideal for
+          imported collections and seasonal drops. Accessible, fun, and
+          conversion-oriented.
+        </div>
+        <div class="actions">
+          <a class="btn" href="casbah-play-home.html">Open Homepage</a>
+        </div>
+      </article>
+    </main>
+
+    <footer>
+      <small
+        >Palettes informed by color psychology and Algerian cultural references.
+        Flag colors from Wikipedia (Pantone 356C green, 186C red).</small
+      >
+    </footer>
+  </body>
+</html>

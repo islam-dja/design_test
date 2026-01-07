@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sahara Sunset - Algerian Kids Toys</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      /* ---- SAHARA SUNSET COLOR THEME ---- */
+      :root {
+        --primary: #e67e22; /* Sunset Orange */
+        --accent1: #c0392b; /* Spice Market Red */
+        --accent2: #3498db; /* Algerian Sky Blue */
+        --accent3: #27ae60; /* Olive Grove Green */
+        --neutral: #edd7b0; /* Desert Sand */
+      }
+      body {
+        background-color: #fefaf3; /* Light version of desert sand */
+        color: #5a4a3a;
+      }
+      .main-header {
+        background-color: white;
+        box-shadow: 0 4px 20px rgba(230, 126, 34, 0.1);
+      }
+      .logo {
+        color: var(--primary);
+        font-weight: 900;
+      }
+      .nav-links a {
+        color: #7a6652;
+        font-weight: 600;
+      }
+      .nav-links a:hover {
+        color: var(--accent1);
+      }
+      .cart-icon {
+        color: var(--accent1);
+      }
+      /* Hero Section */
+      .hero {
+        background: linear-gradient(135deg, var(--primary) 0%, #d35400 100%);
+        color: white;
+        position: relative;
+        overflow: hidden;
+      }
+      .hero:before {
+        content: "";
+        position: absolute;
+        top: -50%;
+        right: -20%;
+        width: 400px;
+        height: 400px;
+        background: radial-gradient(
+          circle,
+          rgba(255, 255, 255, 0.1) 1%,
+          transparent 70%
+        );
+        border-radius: 50%;
+      }
+      .cta-button {
+        background: var(--accent1);
+        color: white;
+        position: relative;
+        z-index: 2;
+        border: none;
+      }
+      .cta-button:hover {
+        background: #a3281f;
+        transform: translateY(-3px);
+        box-shadow: 0 10px 25px rgba(192, 57, 43, 0.4);
+      }
+      /* Section Title */
+      .section-title {
+        color: var(--primary);
+        position: relative;
+        display: inline-block;
+        padding-bottom: 10px;
+      }
+      .section-title:after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 25%;
+        width: 50%;
+        height: 4px;
+        background: linear-gradient(to right, var(--accent2), var(--accent3));
+        border-radius: 2px;
+      }
+      /* Feature Cards */
+      .feature-card {
+        border-top: 6px solid var(--primary);
+        background: white;
+        transition: all 0.4s ease;
+      }
+      .feature-card:hover {
+        transform: translateY(-10px) scale(1.02);
+        box-shadow: 0 15px 30px rgba(230, 126, 34, 0.15);
+      }
+      .feature-card h3 {
+        color: var(--primary);
+      }
+      .feature-card:nth-child(2) h3 {
+        color: var(--accent2);
+      }
+      .feature-card:nth-child(3) h3 {
+        color: var(--accent3);
+      }
+      /* Footer */
+      .main-footer {
+        background: linear-gradient(to right, #2c3e50, #34495e);
+        color: #ecf0f1;
+        margin-top: 5rem;
+      }
+      .back-link {
+        background: var(--accent2);
+        color: white;
+      }
+      .back-link:hover {
+        background: #2980b9;
+      }
+      /* Decorative Elements */
+      .decorative-dots {
+        text-align: center;
+        margin: 2rem 0;
+        letter-spacing: 10px;
+        color: var(--primary);
+        font-size: 2rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="container">
+        <nav class="main-nav">
+          <a href="index.html" class="logo">🌞 Souk el-L3ab</a>
+          <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Sunset Collection</a></li>
+            <li><a href="#">Ceramic Toys</a></li>
+            <li><a href="#">Our Artisans</a></li>
+            <li>
+              <a href="#"><span class="cart-icon">🛒</span></a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="container">
+      <section class="hero">
+        <h1>Colors of Algeria, Joy of Childhood</h1>
+        <p>
+          Inspired by our vibrant sunsets and rich craftsmanship. Each toy tells
+          a story, blending traditional Algerian artistry with playful, modern
+          designs.
+        </p>
+        <a href="#" class="cta-button">Explore the Colorful Collection</a>
+      </section>
+
+      <div class="decorative-dots">✦ ✦ ✦</div>
+
+      <section>
+        <h2 class="section-title">A Festival of Colors & Fun</h2>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h3>🎨 Artisan Color Collection</h3>
+            <p>
+              Vibrant hand-painted toys inspired by traditional Algerian
+              ceramics and textile patterns. Each piece is a burst of joyful
+              color.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>🧩 Interactive Learning Toys</h3>
+            <p>
+              Bright puzzles and games that teach Algerian geography, Arabic
+              alphabet, and numbers through engaging play.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>🤝 Community Crafted</h3>
+            <p>
+              Supporting local artisans while importing complementary toys that
+              match our quality and vibrant aesthetic.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="main-footer">
+      <p>
+        © 2023 Souk el-L3ab. Bringing the colors of Algerian heritage to
+        playtime.
+      </p>
+      <p>🎨 Every color tells a story. Every toy sparks imagination.</p>
+      <a href="index.html" class="back-link">← Back to Design Choices</a>
+    </footer>
+  </body>
+</html>

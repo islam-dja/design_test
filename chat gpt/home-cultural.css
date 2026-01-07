@@ -1,0 +1,87 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Merriweather', serif;
+  background: #F4EBD0;
+  color: #2F2F2F;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 25px 60px;
+  background: #3D405B;
+  color: white;
+}
+
+.header nav a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  padding: 120px 60px;
+  background: #E07A5F;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.values {
+  display: flex;
+  justify-content: space-around;
+  padding: 50px;
+  background: #81B29A;
+  color: white;
+  font-weight: bold;
+}
+
+.showcase {
+  padding: 90px 60px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.card {
+  background: white;
+  padding: 50px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.factory {
+  padding: 90px 60px;
+  background: #3D405B;
+  color: white;
+  text-align: center;
+}
+
+.cta {
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.btn {
+  background: #E07A5F;
+  padding: 15px 35px;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.footer {
+  background: #2F2F2F;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}

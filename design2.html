@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Playful - Algerian Kids Toys</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        :root {
+            --primary: #4FA8EF;    /* Playful Blue */
+            --accent1: #FFD166;    /* Cheerful Yellow */
+            --accent2: #FF85A2;    /* Playful Pink */
+            --accent3: #6BD425;    /* Lively Green */
+        }
+        body { background-color: #f9fdff; }
+        .logo { color: var(--primary); }
+        .nav-links a { color: #666; }
+        .nav-links a:hover { color: var(--accent2); }
+        .cart-icon { color: var(--accent2); }
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, #2B8ACF 100%);
+            color: white;
+        }
+        .cta-button {
+            background: var(--accent1);
+            color: #333;
+        }
+        .cta-button:hover {
+            background: #ffc233;
+            box-shadow: 0 6px 20px rgba(255, 209, 102, 0.4);
+        }
+        .section-title {
+            color: var(--primary);
+            position: relative;
+            display: inline-block;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 10%;
+            width: 80%;
+            height: 4px;
+            background: var(--accent1);
+            border-radius: 2px;
+        }
+        .feature-card {
+            border-top: 6px solid var(--accent2);
+            background: white;
+        }
+        .feature-card h3 { color: var(--primary); }
+    </style>
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <nav class="main-nav">
+                <a href="index.html" class="logo">🎈 ToyFactory Dz</a>
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Best Sellers</a></li>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">For Parents</a></li>
+                    <li><a href="#"><span class="cart-icon">🛒</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <section class="hero">
+            <h1>Spark Joy & Creativity!</h1>
+            <p>We bring the world's best toys to Algeria! A perfect mix of fun local creations and exciting imported toys, all chosen for safety, quality, and endless fun.</p>
+            <a href="#" class="cta-button">Explore All Toys</a>
+        </section>
+        <section>
+            <h2 class="section-title">Why Kids Love Us</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>🌈 Bright & Safe</h3>
+                    <p>All toys use non-toxic, vibrant materials and pass strict safety checks.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🌍 Global Favorites</h3>
+                    <p>Popular building sets, plush toys, and action figures from around the world.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>✨ Local Magic</h3>
+                    <p>Unique toys featuring friendly characters in modern Algerian designs.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="main-footer">
+        <p>© 2023 ToyFactory Dz. Making playtime awesome across Algeria.</p>
+        <p>🚚 Free shipping in Algiers for orders over 5000 DZD</p>
+        <a href="index.html" class="back-link">← Back to Design Choices</a>
+    </footer>
+</body>
+</html>
